@@ -1,0 +1,57 @@
+button {
+  width: 150px;
+  height: 40px;
+  border-radius: 20px;
+  background: linear-gradient(261.69deg, #ff6432 12.12%, #ffa228 86.72%);
+  border: none;
+  font-size: 17px;
+  transition: 0.3s ease-in-out;
+  color: #ffffff;
+}
+button:hover {
+  background: transparent;
+  border: 2px solid #ff6432;
+  cursor: pointer;
+  transition: 0.5s ease;
+  box-shadow:
+    0 0 10px rgba(255, 100, 50, 0.7),
+    0 0 20px rgba(255, 162, 40, 0.5);
+}
+button:focus {
+  outline: none;
+  box-shadow:
+    0 0 10px rgba(255, 100, 50, 0.7),
+    0 0 20px rgba(255, 162, 40, 0.5);
+  transform: scale(1.05);
+  transition: 0.3s ease-in-out;
+}
+
+/* ================= BUTTON RESPONSIVE ================= */
+
+/* tablet */
+@media (max-width: 992px) {
+  button {
+    width: 140px;
+    height: 38px;
+    font-size: 16px;
+  }
+}
+
+/* mobile */
+@media (max-width: 768px) {
+  button {
+    width: 100%;
+    max-width: 220px;
+    height: 42px;
+    font-size: 15px;
+  }
+}
+
+/* very small phones */
+@media (max-width: 480px) {
+  button {
+    max-width: 200px;
+    height: 40px;
+    font-size: 14px;
+  }
+}

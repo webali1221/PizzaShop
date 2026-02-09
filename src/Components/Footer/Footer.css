@@ -1,0 +1,108 @@
+.footer {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  color: white;
+  width: 1280px;
+  height: 200px;
+}
+footer {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  margin-bottom: 50px;
+  transform: translateY(-300px);
+}
+.ul li {
+  color: #515151;
+  font-size: large;
+}
+h5 {
+  font-size: larger;
+}
+.ul {
+  display: flex;
+  align-items: start;
+  justify-content: space-around;
+  flex-direction: column;
+  gap: 10px;
+}
+.icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(261.69deg, #ff6432 12.12%, #ffa228 86.72%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+h3 {
+  font-size: 25px;
+}
+
+/* ================= FOOTER RESPONSIVE ================= */
+
+/* laptop kichrayganda */
+@media (max-width: 1300px) {
+  .footer {
+    width: 100%;
+    padding: 0 20px;
+  }
+}
+
+/* tablet */
+@media (max-width: 992px) {
+  .footer {
+    flex-wrap: wrap;
+    height: auto;
+    gap: 30px;
+  }
+
+  footer {
+    transform: translateY(0);
+  }
+}
+
+/* mobile */
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 25px;
+  }
+
+  .ul {
+    align-items: center;
+  }
+
+  .contact {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+}
+
+/* very small phones */
+@media (max-width: 480px) {
+  h5 {
+    font-size: 16px;
+  }
+
+  .ul li {
+    font-size: 14px;
+  }
+
+  .icons {
+    gap: 10px;
+  }
+}

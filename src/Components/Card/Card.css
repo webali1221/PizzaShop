@@ -1,0 +1,143 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 280px;
+  height: 520px;
+  background: #210a01;
+  border-radius: 20px;
+}
+
+.card:hover {
+  box-shadow:
+    0 0 10px rgba(255, 100, 50, 0.7),
+    0 0 20px rgba(255, 162, 40, 0.5);
+  transition: 0.3s ease-in-out;
+}
+
+.sm {
+  width: 35px;
+  height: 35px;
+  background: transparent;
+  border: 2px solid #ff5924;
+}
+
+.sm:hover {
+  background: linear-gradient(261.69deg, #ff6432 12.12%, #ffa228 86.72%);
+  border: none;
+}
+
+.sm:focus {
+  background: linear-gradient(261.69deg, #ff6432 12.12%, #ffa228 86.72%);
+}
+
+/* Active size button */
+.sm.active {
+  background: linear-gradient(261.69deg, #ff6432 12.12%, #ffa228 86.72%);
+  border: none;
+}
+
+.card-text {
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btns-sm {
+  display: flex;
+  gap: 20px;
+}
+
+.card p {
+  width: 200px;
+}
+
+.nums {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-around;
+}
+
+.price-num {
+  width: 200px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cardbtn {
+  width: 200px;
+}
+
+.cardpilus {
+  width: 200px;
+  background: transparent;
+  border: 2px solid #ff5924;
+}
+
+.cardpilus:hover {
+  background: linear-gradient(261.69deg, #ff6432 12.12%, #ffa228 86.72%);
+  border: none;
+}
+
+
+/* ================= CARD RESPONSIVE ================= */
+
+/* tablet */
+@media (max-width: 992px) {
+  .card {
+    width: 260px;
+    height: auto;
+    padding: 20px 0;
+  }
+
+  .card p {
+    width: 100%;
+    text-align: center;
+  }
+
+  .price-num,
+  .cardbtn,
+  .cardpilus {
+    width: 100%;
+    max-width: 220px;
+  }
+}
+
+/* mobile */
+@media (max-width: 768px) {
+  .card {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .btns-sm {
+    gap: 12px;
+  }
+
+  .nums {
+    justify-content: center;
+  }
+}
+
+/* very small phones */
+@media (max-width: 480px) {
+  .card {
+    max-width: 280px;
+  }
+
+  .sm {
+    width: 30px;
+    height: 30px;
+  }
+
+  .card-text {
+    gap: 6px;
+  }
+}
